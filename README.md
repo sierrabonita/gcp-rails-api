@@ -1,4 +1,4 @@
-# dco-rails-api
+# gcp-rails-api
 
 A simple Ruby on Rails API mode demo site.
 
